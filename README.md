@@ -27,18 +27,6 @@ It helps manage patient information in an organized way using Data Structures an
 - Dynamic Memory Allocation
 - Functions
 
-## How to Run
-
-1. Install GCC compiler.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Compile the program:
-
-   gcc hospital_management.c -o hospital
-
-5. Run the program:
-
-   ./hospital
 
 ## Project Purpose
 This project demonstrates the practical implementation of Linked Lists, Searching and Sorting in C programming.
